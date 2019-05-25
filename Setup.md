@@ -41,4 +41,4 @@ The following steps can be followed for slack app setup:
 
 13. Install the app into the workspace. 
 
-***  You will need to provide the .net core app with the url to an elasticearch instance. URL can be placed in the ElasticsearchEndpoint parameter within the appsettings.json file within the project. ***
+**You will need to provide the .net core app with the url to an elasticearch instance. URL can be placed in the ElasticsearchEndpoint parameter within the appsettings.json file within the project.**
